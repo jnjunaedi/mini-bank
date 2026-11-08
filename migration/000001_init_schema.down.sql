@@ -1,0 +1,3 @@
+DROP TABLE IF NOT EXISTS `accounts`;
+DROP TABLE IF NOT EXISTS `customers`;
+DROP TABLE IF NOT EXISTS `transactions`;

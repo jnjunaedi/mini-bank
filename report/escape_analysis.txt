@@ -1,0 +1,133 @@
+# command-line-arguments
+cmd\api/main.go:32:2: can inline main.deferwrap1
+cmd\api/main.go:52:21: can inline main.func1
+cmd\api/main.go:66:5: can inline main.func2
+C:\Program Files\Go\src\sync\atomic\type.go:67:6: can inline atomic.(*Pointer[go.shape.interface { Error() string }]).CompareAndSwap
+C:\Program Files\Go\src\sync\atomic\type.go:64:6: can inline atomic.(*Pointer[go.shape.interface { Error() string }]).Swap
+C:\Program Files\Go\src\sync\atomic\type.go:61:6: can inline atomic.(*Pointer[go.shape.interface { Error() string }]).Store
+C:\Program Files\Go\src\sync\atomic\type.go:58:6: can inline atomic.(*Pointer[go.shape.interface { Error() string }]).Load
+C:\Program Files\Go\src\sync\atomic\type.go:67:6: can inline atomic.(*Pointer[go.shape.struct { sync.poolDequeue; sync.next sync/atomic.Pointer[sync.poolChainElt]; sync.prev sync/atomic.Pointer[sync.poolChainElt] }]).CompareAndSwap
+C:\Program Files\Go\src\sync\atomic\type.go:64:6: can inline atomic.(*Pointer[go.shape.struct { sync.poolDequeue; sync.next sync/atomic.Pointer[sync.poolChainElt]; sync.prev sync/atomic.Pointer[sync.poolChainElt] }]).Swap
+C:\Program Files\Go\src\sync\atomic\type.go:61:6: can inline atomic.(*Pointer[go.shape.struct { sync.poolDequeue; sync.next sync/atomic.Pointer[sync.poolChainElt]; sync.prev sync/atomic.Pointer[sync.poolChainElt] }]).Store
+C:\Program Files\Go\src\sync\atomic\type.go:58:6: can inline atomic.(*Pointer[go.shape.struct { sync.poolDequeue; sync.next sync/atomic.Pointer[sync.poolChainElt]; sync.prev sync/atomic.Pointer[sync.poolChainElt] }]).Load
+C:\Program Files\Go\src\sync\atomic\type.go:67:6: can inline atomic.(*Pointer[go.shape.string]).CompareAndSwap
+C:\Program Files\Go\src\sync\atomic\type.go:64:6: can inline atomic.(*Pointer[go.shape.string]).Swap
+C:\Program Files\Go\src\sync\atomic\type.go:61:6: can inline atomic.(*Pointer[go.shape.string]).Store
+C:\Program Files\Go\src\sync\atomic\type.go:58:6: can inline atomic.(*Pointer[go.shape.string]).Load
+C:\Program Files\Go\src\sync\atomic\type.go:67:6: can inline atomic.(*Pointer[go.shape.c29c394a48c0e148dc5f2b44dafd2f469075c4ce204db5ab2e807f80a75aec77]).CompareAndSwap
+C:\Program Files\Go\src\sync\atomic\type.go:64:6: can inline atomic.(*Pointer[go.shape.c29c394a48c0e148dc5f2b44dafd2f469075c4ce204db5ab2e807f80a75aec77]).Swap
+C:\Program Files\Go\src\sync\atomic\type.go:61:6: can inline atomic.(*Pointer[go.shape.c29c394a48c0e148dc5f2b44dafd2f469075c4ce204db5ab2e807f80a75aec77]).Store
+C:\Program Files\Go\src\sync\atomic\type.go:58:6: can inline atomic.(*Pointer[go.shape.c29c394a48c0e148dc5f2b44dafd2f469075c4ce204db5ab2e807f80a75aec77]).Load
+C:\Program Files\Go\src\sync\atomic\type.go:67:6: can inline atomic.(*Pointer[net/http.response]).CompareAndSwap
+C:\Program Files\Go\src\sync\atomic\type.go:64:6: can inline atomic.(*Pointer[net/http.response]).Swap
+C:\Program Files\Go\src\sync\atomic\type.go:61:6: can inline atomic.(*Pointer[net/http.response]).Store
+C:\Program Files\Go\src\sync\atomic\type.go:58:6: can inline atomic.(*Pointer[net/http.response]).Load
+C:\Program Files\Go\src\sync\atomic\type.go:67:6: can inline atomic.(*Pointer[string]).CompareAndSwap
+C:\Program Files\Go\src\sync\atomic\type.go:64:6: can inline atomic.(*Pointer[string]).Swap
+C:\Program Files\Go\src\sync\atomic\type.go:61:6: can inline atomic.(*Pointer[string]).Store
+C:\Program Files\Go\src\sync\atomic\type.go:58:6: can inline atomic.(*Pointer[string]).Load
+C:\Program Files\Go\src\sync\atomic\type.go:67:6: can inline atomic.(*Pointer[sync.poolChainElt]).CompareAndSwap
+C:\Program Files\Go\src\sync\atomic\type.go:64:6: can inline atomic.(*Pointer[sync.poolChainElt]).Swap
+C:\Program Files\Go\src\sync\atomic\type.go:61:6: can inline atomic.(*Pointer[sync.poolChainElt]).Store
+C:\Program Files\Go\src\sync\atomic\type.go:58:6: can inline atomic.(*Pointer[sync.poolChainElt]).Load
+C:\Program Files\Go\src\sync\atomic\type.go:67:6: can inline atomic.(*Pointer[error]).CompareAndSwap
+C:\Program Files\Go\src\sync\atomic\type.go:64:6: can inline atomic.(*Pointer[error]).Swap
+C:\Program Files\Go\src\sync\atomic\type.go:61:6: can inline atomic.(*Pointer[error]).Store
+C:\Program Files\Go\src\sync\atomic\type.go:58:6: can inline atomic.(*Pointer[error]).Load
+cmd\api/main.go:34:37: inlining call to utils.NewIDGenerator
+cmd\api/main.go:35:41: inlining call to utils.NewAccountNumber
+cmd\api/main.go:36:34: inlining call to security.NewPassword
+cmd\api/main.go:38:48: inlining call to repository.NewAccountRepository
+cmd\api/main.go:39:40: inlining call to usecase.NewAccountUsecase
+cmd\api/main.go:40:45: inlining call to handler.NewAccountHandler
+cmd\api/main.go:42:56: inlining call to repository.NewTransactionRepository
+cmd\api/main.go:43:48: inlining call to usecase.NewTransactionUsecase
+cmd\api/main.go:44:53: inlining call to handler.NewTransactionHandler
+cmd\api/main.go:46:20: inlining call to chi.NewRouter
+cmd\api/main.go:48:7: inlining call to chi.(*Mux).Use
+cmd\api/main.go:49:7: inlining call to chi.(*Mux).Use
+cmd\api/main.go:50:26: inlining call to middleware.Timeout
+cmd\api/main.go:50:7: inlining call to chi.(*Mux).Use
+cmd\api/main.go:78:71: inlining call to context.Background
+cmd\api/main.go:82:13: inlining call to log.Printf
+cmd\api/main.go:46:20: inlining call to chi.NewMux
+C:\Program Files\Go\src\sync\atomic\type.go:67:6: inlining call to atomic.(*Pointer[go.shape.c29c394a48c0e148dc5f2b44dafd2f469075c4ce204db5ab2e807f80a75aec77]).CompareAndSwap
+C:\Program Files\Go\src\sync\atomic\type.go:64:6: inlining call to atomic.(*Pointer[go.shape.c29c394a48c0e148dc5f2b44dafd2f469075c4ce204db5ab2e807f80a75aec77]).Swap
+C:\Program Files\Go\src\sync\atomic\type.go:61:6: inlining call to atomic.(*Pointer[go.shape.c29c394a48c0e148dc5f2b44dafd2f469075c4ce204db5ab2e807f80a75aec77]).Store
+C:\Program Files\Go\src\sync\atomic\type.go:58:6: inlining call to atomic.(*Pointer[go.shape.c29c394a48c0e148dc5f2b44dafd2f469075c4ce204db5ab2e807f80a75aec77]).Load
+C:\Program Files\Go\src\sync\atomic\type.go:67:6: inlining call to atomic.(*Pointer[go.shape.string]).CompareAndSwap
+C:\Program Files\Go\src\sync\atomic\type.go:64:6: inlining call to atomic.(*Pointer[go.shape.string]).Swap
+C:\Program Files\Go\src\sync\atomic\type.go:61:6: inlining call to atomic.(*Pointer[go.shape.string]).Store
+C:\Program Files\Go\src\sync\atomic\type.go:58:6: inlining call to atomic.(*Pointer[go.shape.string]).Load
+C:\Program Files\Go\src\sync\atomic\type.go:67:6: inlining call to atomic.(*Pointer[go.shape.struct { sync.poolDequeue; sync.next sync/atomic.Pointer[sync.poolChainElt]; sync.prev sync/atomic.Pointer[sync.poolChainElt] }]).CompareAndSwap
+C:\Program Files\Go\src\sync\atomic\type.go:64:6: inlining call to atomic.(*Pointer[go.shape.struct { sync.poolDequeue; sync.next sync/atomic.Pointer[sync.poolChainElt]; sync.prev sync/atomic.Pointer[sync.poolChainElt] }]).Swap
+C:\Program Files\Go\src\sync\atomic\type.go:61:6: inlining call to atomic.(*Pointer[go.shape.struct { sync.poolDequeue; sync.next sync/atomic.Pointer[sync.poolChainElt]; sync.prev sync/atomic.Pointer[sync.poolChainElt] }]).Store
+C:\Program Files\Go\src\sync\atomic\type.go:58:6: inlining call to atomic.(*Pointer[go.shape.struct { sync.poolDequeue; sync.next sync/atomic.Pointer[sync.poolChainElt]; sync.prev sync/atomic.Pointer[sync.poolChainElt] }]).Load
+C:\Program Files\Go\src\sync\atomic\type.go:67:6: inlining call to atomic.(*Pointer[go.shape.interface { Error() string }]).CompareAndSwap
+C:\Program Files\Go\src\sync\atomic\type.go:64:6: inlining call to atomic.(*Pointer[go.shape.interface { Error() string }]).Swap
+C:\Program Files\Go\src\sync\atomic\type.go:61:6: inlining call to atomic.(*Pointer[go.shape.interface { Error() string }]).Store
+C:\Program Files\Go\src\sync\atomic\type.go:58:6: inlining call to atomic.(*Pointer[go.shape.interface { Error() string }]).Load
+<autogenerated>:1: inlining call to sync.(*poolDequeue).pack
+<autogenerated>:1: inlining call to sync.(*poolDequeue).unpack
+<autogenerated>:1: inlining call to reflect.flag.kind
+<autogenerated>:1: inlining call to reflect.flag.kind
+<autogenerated>:1: inlining call to reflect.flag.mustBe
+<autogenerated>:1: inlining call to reflect.flag.kind
+<autogenerated>:1: inlining call to reflect.flag.mustBe
+<autogenerated>:1: inlining call to reflect.flag.kind
+<autogenerated>:1: inlining call to reflect.flag.mustBeAssignable
+<autogenerated>:1: inlining call to reflect.flag.mustBeAssignable
+<autogenerated>:1: inlining call to reflect.flag.mustBeExported
+<autogenerated>:1: inlining call to reflect.flag.mustBeExported
+<autogenerated>:1: inlining call to reflect.flag.ro
+<autogenerated>:1: inlining call to reflect.flag.ro
+C:/GOPATH/pkg/mod/github.com/go-chi/chi/v5@v5.3.2/middleware/timeout.go:33:14: leaking param: next
+C:/GOPATH/pkg/mod/github.com/go-chi/chi/v5@v5.3.2/middleware/timeout.go:34:14: leaking param: w
+C:/GOPATH/pkg/mod/github.com/go-chi/chi/v5@v5.3.2/middleware/timeout.go:34:37: leaking param: r
+cmd\api/main.go:52:26: leaking param: r
+C:\Program Files\Go\src\log\log.go:408:24: leaking param: b to result ~r0 level=0
+cmd\api/main.go:25:13: ... argument does not escape
+cmd\api/main.go:30:13: ... argument does not escape
+cmd\api/main.go:34:37: &utils.idGeneratorImpl{} escapes to heap
+cmd\api/main.go:35:41: &utils.AccountNumberImpl{} escapes to heap
+cmd\api/main.go:36:34: &security.PasswordImpl{} escapes to heap
+cmd\api/main.go:38:48: &repository.AccountRepository{...} escapes to heap
+cmd\api/main.go:39:40: &usecase.AccountUsecase{...} escapes to heap
+cmd\api/main.go:40:45: &handler.AccountHandler{...} escapes to heap
+cmd\api/main.go:42:56: &repository.TransactionRepository{...} escapes to heap
+cmd\api/main.go:43:48: &usecase.TransactionUsecase{...} escapes to heap
+cmd\api/main.go:44:53: &handler.TransactionHandler{...} escapes to heap
+cmd\api/main.go:46:20: &chi.Mux{...} escapes to heap
+cmd\api/main.go:46:20: &chi.node{} escapes to heap
+cmd\api/main.go:46:20: &sync.Pool{} escapes to heap
+cmd\api/main.go:46:20: func literal escapes to heap
+cmd\api/main.go:48:7: ... argument does not escape
+cmd\api/main.go:48:7: "chi: all middlewares must be defined before routes on a mux" escapes to heap
+cmd\api/main.go:48:7: append escapes to heap
+cmd\api/main.go:49:7: ... argument does not escape
+cmd\api/main.go:49:7: "chi: all middlewares must be defined before routes on a mux" escapes to heap
+cmd\api/main.go:49:7: append escapes to heap
+cmd\api/main.go:50:7: ... argument does not escape
+cmd\api/main.go:50:26: func literal escapes to heap
+C:/GOPATH/pkg/mod/github.com/go-chi/chi/v5@v5.3.2/middleware/timeout.go:34:9: func literal escapes to heap
+C:/GOPATH/pkg/mod/github.com/go-chi/chi/v5@v5.3.2/middleware/timeout.go:36:10: func literal does not escape
+cmd\api/main.go:50:7: "chi: all middlewares must be defined before routes on a mux" escapes to heap
+cmd\api/main.go:50:7: append escapes to heap
+cmd\api/main.go:52:21: func literal does not escape
+cmd\api/main.go:53:46: accountHandler.RegisterHandler escapes to heap
+cmd\api/main.go:54:53: accountHandler.CheckProfileHandler escapes to heap
+cmd\api/main.go:55:57: transactionHandler.CashDepositHandler escapes to heap
+cmd\api/main.go:56:60: transactionHandler.CashWithdrawalHandler escapes to heap
+cmd\api/main.go:57:53: transactionHandler.TransferHandler escapes to heap
+cmd\api/main.go:58:57: transactionHandler.BatchDepositGajiHandler escapes to heap
+cmd\api/main.go:61:9: &http.Server{...} escapes to heap
+cmd\api/main.go:66:5: func literal escapes to heap
+cmd\api/main.go:68:14: ... argument does not escape
+cmd\api/main.go:74:15: ... argument does not escape
+cmd\api/main.go:74:29: syscall.Signal(2) does not escape
+cmd\api/main.go:74:45: syscall.Signal(15) does not escape
+cmd\api/main.go:78:71: context.backgroundCtx{} escapes to heap
+cmd\api/main.go:82:13: ... argument does not escape
+cmd\api/main.go:82:13: func literal does not escape
+<autogenerated>:1: &reflect.ValueError{...} escapes to heap
+<autogenerated>:1: &reflect.ValueError{...} escapes to heap
