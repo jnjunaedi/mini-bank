@@ -1,4 +1,4 @@
-# 🏦 Mini-Bank System
+# 🏦 Sistem Mini-Bank
 
 Aplikasi *mini-banking* modular berbasis **Go native** dan **MySQL 8.0** dengan pendekatan **Clean Architecture**. Sistem ini menangani alur finansial inti—seperti *cash deposit*, *withdrawal*, *transfer*, dan *batch salary disbursement*—dengan batas transaksi ACID (`BeginTx`) untuk menjaga konsistensi saldo saat transaksi konkuren. Seluruh lapisan dibangun tanpa *framework* eksternal atau ORM agar kontrol SQL, alokasi memori, dan batas *layer* tetap transparan, serta mengutamakan *value semantics* dan *explicit resource cleanup* untuk menekan *overhead* GC.
 
